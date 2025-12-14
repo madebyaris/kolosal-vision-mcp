@@ -1,0 +1,26 @@
+# Source files
+src/
+
+# Test files
+test/
+
+# Config files
+tsconfig.json
+.gitignore
+.git/
+
+# Sample files
+sample.pdf
+
+# Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+

@@ -1,23 +1,48 @@
 {
-  "name": "kolosal-mcp-vision",
+  "name": "kolosal-vision-mcp",
   "version": "1.0.0",
-  "description": "MCP server for Kolosal Vision - analyze images using AI",
+  "description": "MCP server for Kolosal Vision - AI-powered image analysis and OCR",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "kolosal-vision-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
-    "dev": "tsc --watch"
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
   },
   "keywords": [
     "mcp",
+    "model-context-protocol",
     "kolosal",
     "vision",
     "image-analysis",
-    "ai"
+    "ocr",
+    "ai",
+    "claude",
+    "cursor",
+    "anthropic"
   ],
-  "author": "",
+  "author": "Aris Setiawan",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madebyaris/kolosal-vision-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/madebyaris/kolosal-vision-mcp/issues"
+  },
+  "homepage": "https://github.com/madebyaris/kolosal-vision-mcp#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0"
   },
